@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Portfolio of Swetha Routhu — PHP and MySQL web developer, educator and computer science professional.">
+<title>Swetha Routhu | PHP & MySQL Web Developer</title>
+<style>
+:root{--bg:#f5f7fb;--ink:#182230;--muted:#64748b;--brand:#2457d6;--brand2:#173c9b;--card:#fff;--line:#e5eaf2}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+a{color:var(--brand);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{width:min(1080px,92%);margin:auto}
+header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+nav{min-height:68px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{font-weight:800;letter-spacing:.2px;color:var(--ink)}.navlinks{display:flex;gap:22px;flex-wrap:wrap;font-size:.94rem}
+.hero{padding:76px 0 66px;background:linear-gradient(130deg,#eef3ff,#fff 60%,#f1f7ff)}
+.eyebrow{color:var(--brand);font-weight:700;text-transform:uppercase;letter-spacing:1.4px;font-size:.78rem}
+h1{font-size:clamp(2.25rem,6vw,4rem);line-height:1.08;margin:12px 0 16px;letter-spacing:-1.5px}
+.lead{font-size:1.16rem;color:#475569;max-width:720px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-block;padding:11px 18px;border-radius:9px;background:var(--brand);color:#fff;font-weight:650}
+.btn:hover{background:var(--brand2);text-decoration:none}.btn.secondary{background:#fff;color:var(--brand);border:1px solid #cbd5e1}
+section{padding:58px 0}.section-head{margin-bottom:25px}h2{font-size:1.85rem;margin:0 0 8px} .sub{color:var(--muted);margin:0}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;box-shadow:0 8px 24px rgba(15,23,42,.035)}
+.card h3{margin:0 0 8px;font-size:1.15rem}.card p{margin:7px 0;color:#526174}
+.taglist{display:flex;flex-wrap:wrap;gap:8px;margin-top:15px}
+.tag{font-size:.82rem;background:#eef3ff;color:#2448a6;padding:5px 10px;border-radius:99px}
+.project-links{display:flex;gap:14px;flex-wrap:wrap;margin-top:15px;font-weight:650}
+.skills{display:flex;flex-wrap:wrap;gap:10px}.skill{background:#fff;border:1px solid var(--line);border-radius:9px;padding:9px 13px}
+.about{max-width:850px;color:#475569}
+.note{font-size:.9rem;color:var(--muted);border-left:3px solid #9bb5ff;padding:9px 13px;background:#f8faff;border-radius:0 8px 8px 0}
+footer{padding:28px 0;background:#111c32;color:#dbe4f3;margin-top:20px}footer p{margin:0}
+@media(max-width:700px){.grid{grid-template-columns:1fr}.navlinks{gap:12px;font-size:.85rem}.hero{padding:55px 0}.navlinks a:nth-child(4){display:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+  <a class="logo" href="#">Swetha Routhu</a>
+  <div class="navlinks"><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#experience">Experience</a></div>
+</nav></div></header>
+
+<main>
+<section class="hero"><div class="wrap">
+  <div class="eyebrow">PHP & MySQL Web Developer · Computer Science Educator</div>
+  <h1>Building practical web applications<br>for real-world needs.</h1>
+  <p class="lead">I am Swetha Routhu, a Computer Science professional with practical experience in PHP/MySQL website development, website administration and academic software applications. I also bring around six years of teaching experience.</p>
+  <div class="actions">
+    <a class="btn" href="#projects">View my projects</a>
+    <a class="btn secondary" href="https://github.com/swetharth/online-exam-system" target="_blank" rel="noopener">View GitHub project</a>
+  </div>
+</div></section>
+
+<section id="about"><div class="wrap">
+  <div class="section-head"><h2>About me</h2><p class="sub">A blend of academic experience and hands-on development.</p></div>
+  <p class="about">I work as an Assistant Professor in Computer Science and Engineering at Satya Institute of Technology and Management (SITAM), Vizianagaram. My technical work includes PHP, MySQL, front-end web technologies, website maintenance and the development of an online examination system. I am interested in building useful, maintainable web solutions for educational institutions and small businesses.</p>
+  <div class="note">I take on freelance and part-time web development work subject to project scope and availability. My portfolio describes academic and independent project experience; it does not represent software-company employment.</div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+  <div class="section-head"><h2>Selected projects</h2><p class="sub">Live websites and a public code repository.</p></div>
+  <div class="grid">
+    <article class="card">
+      <h3>Online Examination System</h3>
+      <p>A PHP/MySQL-based examination portal for B.Tech mid examinations, with student examination flow and administrative features.</p>
+      <div class="taglist"><span class="tag">Core PHP</span><span class="tag">MySQL</span><span class="tag">HTML/CSS</span><span class="tag">Bootstrap</span><span class="tag">JavaScript</span></div>
+      <p><strong>Features:</strong> student login, MCQ interface, question palette, previous/next navigation, answer submission, admin dashboard, CSV student import, bulk question upload, exam scheduling, class and subject management.</p>
+      <div class="project-links"><a href="https://github.com/swetharth/online-exam-system" target="_blank" rel="noopener">GitHub repository ↗</a></div>
+    </article>
+    <article class="card">
+      <h3>SITAM website</h3>
+      <p>Institutional website project associated with my website administration, maintenance and update experience.</p>
+      <div class="project-links"><a href="https://sitam.org" target="_blank" rel="noopener">Visit website ↗</a></div>
+    </article>
+    <article class="card">
+      <h3>GB Anil website</h3>
+      <p>Website project included in my practical web portfolio.</p>
+      <div class="project-links"><a href="https://gbanil.com" target="_blank" rel="noopener">Visit website ↗</a></div>
+    </article>
+    <article class="card">
+      <h3>CREDAI Vizianagaram</h3>
+      <p>Website project included in my practical web portfolio.</p>
+      <div class="project-links"><a href="https://credaivizianagaram.com" target="_blank" rel="noopener">Visit website ↗</a></div>
+    </article>
+  </div>
+  <p class="note" style="margin-top:18px">Before publishing, confirm that you have permission to showcase each project and that the descriptions accurately reflect your personal contribution. Do not upload institutional source code, private data, passwords or hosting credentials.</p>
+</div></section>
+
+<section id="skills"><div class="wrap">
+  <div class="section-head"><h2>Technical skills</h2><p class="sub">Technologies and areas I work with.</p></div>
+  <div class="skills">
+    <span class="skill">Core PHP</span><span class="skill">MySQL</span><span class="skill">HTML5</span><span class="skill">CSS3</span>
+    <span class="skill">Bootstrap</span><span class="skill">JavaScript</span><span class="skill">Website maintenance</span>
+    <span class="skill">cPanel & deployment</span><span class="skill">Python</span><span class="skill">Java</span>
+    <span class="skill">C programming</span><span class="skill">Data Structures</span><span class="skill">DBMS</span>
+    <span class="skill">Machine Learning</span><span class="skill">Qiskit / Quantum Computing</span>
+  </div>
+</div></section>
+
+<section id="experience"><div class="wrap">
+  <div class="section-head"><h2>Academic background</h2><p class="sub">Teaching, research and technical practice.</p></div>
+  <div class="grid">
+    <article class="card"><h3>Assistant Professor — CSE</h3><p>Satya Institute of Technology and Management (SITAM), Vizianagaram</p><p>Approximately six years of teaching experience.</p></article>
+    <article class="card"><h3>Education & qualifications</h3><p>M.Tech in Computer Science and Engineering; B.Tech in Information Technology; UGC NET qualified in Computer Science and Applications.</p></article>
+    <article class="card"><h3>Research interests</h3><p>Machine Learning, multimodal depression detection, mental health analysis and Quantum Machine Learning.</p></article>
+    <article class="card"><h3>Quantum computing activities</h3><p>Qiskit-based learning and teaching activities, quantum circuits, Bell states, GHZ states and quantum project work.</p></article>
+  </div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <div class="section-head"><h2>Let's work together</h2><p class="sub">Available for suitable freelance, part-time and website maintenance projects.</p></div>
+  <div class="card">
+    <p>For project enquiries, please contact me through LinkedIn or GitHub.</p>
+    <div class="project-links">
+      <a href="https://github.com/swetharth" target="_blank" rel="noopener">GitHub profile ↗</a>
+      <a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn ↗</a>
+    </div>
+    <p class="note">Add your preferred professional email address and LinkedIn profile URL here before sharing this portfolio with employers or clients.</p>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap"><p>© 2026 Swetha Routhu · PHP & MySQL Web Developer · Computer Science Educator</p></div></footer>
+</body></html>
